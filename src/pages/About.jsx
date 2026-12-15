@@ -50,8 +50,7 @@ const About = () => {
               src="/images/MyProfessional.webp"
               className="w-full h-full object-cover grayscale opacity-60 group-hover:opacity-100 group-hover:grayscale-0 transition duration-700"
             />
-
-            {/* 👇 OVERLAY CONTENT */}
+            
             <div className="absolute bottom-0 left-0 w-full p-6 bg-linear-to-t from-black/80 via-black/20 to-transparent">
               <div className="flex items-end justify-between">
                 {/* LEFT TEXT */}
@@ -104,8 +103,7 @@ const About = () => {
             <h3 className="text-2xl font-bold uppercase mb-6">Languages</h3>
 
             {[
-              { name: "C++", val: "99%" },
-              { name: "Go", val: "99%" },
+              { name: "C++", val: "99%" },              
               { name: "JavaScript", val: "99%" },
               { name: "HTML", val: "99%" },
               { name: "CSS", val: "99%" },
@@ -183,7 +181,7 @@ const About = () => {
             <h3 className="text-2xl font-bold uppercase mb-6">Tools</h3>
 
             <div className="flex flex-wrap gap-2">
-              {["Docker", "Kubernetes", "Git", "CI/CD", "Terraform"].map(
+              {["Docker", "Git", "CI/CD"].map(
                 (tool) => (
                   <span
                     key={tool}
@@ -214,7 +212,7 @@ const About = () => {
           },
           {
             label: "LeetCode questions solved",
-            val: "270+",
+            val: "340+",
             color: "text-secondary",
           },
           { label: "CodeChef rating", val: "1733 (3*)", color: "text-primary" },

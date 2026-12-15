@@ -37,7 +37,7 @@ const ProjectsMain = () => {
             {/* IMAGE */}
             <div className="md:w-1/2 relative min-h-75">
               <img
-                src="/images/skyline.webp"
+                src="/images/Fast Mail.webp"
                 className="absolute inset-0 w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition duration-700"
               />
             </div>
@@ -50,12 +50,14 @@ const ProjectsMain = () => {
                 </span>
 
                 <h2 className="font-headline text-3xl uppercase mt-4 mb-4">
-                  Paper_Trade.exe
+                  FastMail.exe
                 </h2>
 
-                <p className="text-on-surface-variant text-sm mb-6">
-                  Where curiosity meets capital markets. A platform that empowers students to practice investing through real market data, in a completely risk-free environment. 
-                  Designed for clarity, built for confidence — helping the next generation of investors make informed decisions before their first real trade.
+                <p className="text-on-surface-variant text-sm mb-6">                  
+                  A project which put all the email of the last 24 hours in one place with summary of the email.
+                  It arrange email on basis of the importance or hierarchy set by the user.
+
+                  PROJECT IS UNDER DEVELOPMENT AND WILL BE RELEASED SOON.
                 </p>
 
                 <div className="flex gap-2 mb-6 flex-wrap">
@@ -72,20 +74,17 @@ const ProjectsMain = () => {
                     TAILWIND.CSS
                   </span>
                   <span className="px-3 py-1 bg-white/5 text-primary text-[10px] rounded-lg uppercase">
-                    DATABASE
-                  </span>
-                  <span className="px-3 py-1 bg-white/5 text-primary text-[10px] rounded-lg uppercase">
-                    yfinance API
-                  </span>
+                    GOOGLE-API
+                  </span>                  
                 </div>
               </div>
 
              <div className="flex gap-4">
-                <a href="https://paper-trading-beige.vercel.app/" target="_blank" rel="noopener noreferrer" className="px-8 py-5 cursor-pointer bg-linear-to-r from-white/70 to-white text-black rounded-xl text-xs font-bold uppercase tracking-widest hover:scale-105 transition">
+                <a href="#" target="_blank" rel="noopener noreferrer" className="px-8 py-5 cursor-pointer bg-linear-to-r from-white/70 to-white text-black rounded-xl text-xs font-bold uppercase tracking-widest hover:scale-105 transition">
                   INITIALIZE_DEMO
                 </a>
 
-                <a href="https://github.com/Name-Archit/PaperTrading" target="_blank" rel="noopener noreferrer" aria-label="View Paper Trading source code on GitHub" className="p-3 border cursor-pointer border-white/20 rounded-xl hover:bg-white/10 transition">
+                <a href="#" target="_blank" rel="noopener noreferrer" aria-label="View Self-Debug source code on GitHub" className="p-3 border cursor-pointer border-white/20 rounded-xl hover:bg-white/10 transition">
                   <span className="material-symbols-outlined text-sm">
                     code
                   </span>
@@ -99,18 +98,19 @@ const ProjectsMain = () => {
         <div className="md:col-span-4 group p-8 rounded-3xl border border-white/10 hover:border-secondary/30 hover:shadow-[0_0_50px_rgba(0,210,255,0.4)] transition duration-500">
           <div className="mb-6 aspect-square overflow-hidden rounded-xl">
             <img
-              src="/images/Fast Mail.webp"
+              src="/images/Design.jpg"
               className="w-full h-full object-cover grayscale group-hover:grayscale-0 transition"
             />           
           </div>
              <span className="text-[12px] text-secondary tracking-widest">
                   02 // PROJECT-02
                 </span>
-          <h2 className="font-headline text-2xl mb-3">FAST-MAIL.EXE</h2>
+          <h2 className="font-headline text-2xl mb-3">Code_Snippet.EXE</h2>
 
           <p className="text-sm text-on-surface-variant mb-4">
-            Ai-assisted email design to summarize your email and put it on one place with in priority order.
-            It is fast and effective way to manage your email in one place.
+            A project to store the snippet of the code to be reused again.
+            It stores the code snippet in the database and also provides the option do CRUD operations.
+            It also provides the option to search the snippet by language and also by tags.
           </p>
 
         <div className="flex gap-2 mb-6 flex-wrap">
@@ -121,25 +121,22 @@ const ProjectsMain = () => {
                     HTML
                   </span>
                   <span className="px-3 py-1 bg-white/5 text-primary text-[10px] rounded-lg uppercase">
-                    GMAIL-API
+                    CODE-SNIPPET
                   </span>
                   <span className="px-3 py-1 bg-white/5 text-primary text-[10px] rounded-lg uppercase">
                     TAILWIND.CSS
                   </span>
                   <span className="px-3 py-1 bg-white/5 text-primary text-[10px] rounded-lg uppercase">
                     VUE.JS
-                  </span>
-                  <span className="px-3 py-1 bg-white/5 text-primary text-[10px] rounded-lg uppercase">
-                    AI-ASSIST
-                  </span>
+                  </span>                  
                 </div>
 
          <div className="flex gap-4">
-                <a href="https://paper-trading-beige.vercel.app/" target="_blank" rel="noopener noreferrer" className="px-8 py-5 cursor-pointer bg-linear-to-r from-white/70 to-white text-black rounded-xl text-xs font-bold uppercase tracking-widest hover:scale-105 transition">
+                <a href="https://codeflare-seven.vercel.app/" target="_blank" rel="noopener noreferrer" className="px-8 py-5 cursor-pointer bg-linear-to-r from-white/70 to-white text-black rounded-xl text-xs font-bold uppercase tracking-widest hover:scale-105 transition">
                   INITIALIZE_DEMO
                 </a>
 
-                <a href="https://github.com/Name-Archit/PaperTrading" target="_blank" rel="noopener noreferrer" aria-label="View Paper Trading source code on GitHub" className="p-3 border cursor-pointer border-white/20 rounded-xl hover:bg-white/10 transition">
+                <a href="https://github.com/Name-Archit/CodeSnippetHub" target="_blank" rel="noopener noreferrer" aria-label="View Code Snippet Hub source code on GitHub" className="p-3 border cursor-pointer border-white/20 rounded-xl hover:bg-white/10 transition">
                   <span className="material-symbols-outlined text-sm">
                     code
                   </span>
