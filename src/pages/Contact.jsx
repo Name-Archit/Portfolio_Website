@@ -152,7 +152,7 @@ const Contact = () => {
                 </div>
               </div>
 
-              <span className="material-symbols-outlined text-outline group-hover:text-primary transition-colors">
+              <span className="material-symbols-outlined text-outline group-hover:text-primary transition-colors cursor-pointer">
                 content_copy
               </span>
             </button>
