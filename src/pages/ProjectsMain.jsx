@@ -37,7 +37,7 @@ const ProjectsMain = () => {
             {/* IMAGE */}
             <div className="md:w-1/2 relative min-h-75">
               <img
-                src="/images/Fast Mail.webp"
+                src="/images/Design.jpg"
                 className="absolute inset-0 w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition duration-700"
               />
             </div>
@@ -50,14 +50,13 @@ const ProjectsMain = () => {
                 </span>
 
                 <h2 className="font-headline text-3xl uppercase mt-4 mb-4">
-                  FastMail.exe
+                  Code_Snippet.EXE
                 </h2>
 
                 <p className="text-on-surface-variant text-sm mb-6">                  
-                  A project which put all the email of the last 24 hours in one place with summary of the email.
-                  It arrange email on basis of the importance or hierarchy set by the user.
-
-                  PROJECT IS UNDER DEVELOPMENT AND WILL BE RELEASED SOON.
+                  A project to store the snippet of the code to be reused again.
+                  It stores the code snippet in the database and also provides the option do CRUD operations.
+                  It also provides the option to search the snippet by language and also by tags.
                 </p>
 
                 <div className="flex gap-2 mb-6 flex-wrap">
@@ -65,7 +64,7 @@ const ProjectsMain = () => {
                     REACT
                   </span>
                   <span className="px-3 py-1 bg-white/5 text-primary text-[10px] rounded-lg uppercase">
-                    HTML
+                    JAVASCRIPT
                   </span>
                   <span className="px-3 py-1 bg-white/5 text-primary text-[10px] rounded-lg uppercase">
                     PYTHON
@@ -74,17 +73,17 @@ const ProjectsMain = () => {
                     TAILWIND.CSS
                   </span>
                   <span className="px-3 py-1 bg-white/5 text-primary text-[10px] rounded-lg uppercase">
-                    GOOGLE-API
+                    DOCKER
                   </span>                  
                 </div>
               </div>
 
              <div className="flex gap-4">
-                <a href="#" target="_blank" rel="noopener noreferrer" className="px-8 py-5 cursor-pointer bg-linear-to-r from-white/70 to-white text-black rounded-xl text-xs font-bold uppercase tracking-widest hover:scale-105 transition">
+                <a href="https://codeflare-seven.vercel.app/" target="_blank" rel="noopener noreferrer" className="px-8 py-5 cursor-pointer bg-linear-to-r from-white/70 to-white text-black rounded-xl text-xs font-bold uppercase tracking-widest hover:scale-105 transition">
                   INITIALIZE_DEMO
                 </a>
 
-                <a href="#" target="_blank" rel="noopener noreferrer" aria-label="View Self-Debug source code on GitHub" className="p-3 border cursor-pointer border-white/20 rounded-xl hover:bg-white/10 transition">
+                <a href="https://github.com/Name-Archit/CodeSnippetHub" target="_blank" rel="noopener noreferrer" aria-label="View Self-Debug source code on GitHub" className="p-3 border cursor-pointer border-white/20 rounded-xl hover:bg-white/10 transition">
                   <span className="material-symbols-outlined text-sm">
                     code
                   </span>
@@ -98,30 +97,31 @@ const ProjectsMain = () => {
         <div className="md:col-span-4 group p-8 rounded-3xl border border-white/10 hover:border-secondary/30 hover:shadow-[0_0_50px_rgba(0,210,255,0.4)] transition duration-500">
           <div className="mb-6 aspect-square overflow-hidden rounded-xl">
             <img
-              src="/images/Design.jpg"
+              src="/images/FastMail.webp"
               className="w-full h-full object-cover grayscale group-hover:grayscale-0 transition"
             />           
           </div>
              <span className="text-[12px] text-secondary tracking-widest">
                   02 // PROJECT-02
                 </span>
-          <h2 className="font-headline text-2xl mb-3">Code_Snippet.EXE</h2>
+          <h2 className="font-headline text-2xl mb-3">FastMail.exe</h2>
 
-          <p className="text-sm text-on-surface-variant mb-4">
-            A project to store the snippet of the code to be reused again.
-            It stores the code snippet in the database and also provides the option do CRUD operations.
-            It also provides the option to search the snippet by language and also by tags.
+          <p className="text-sm text-on-surface-variant mb-4">            
+             A project which put all the email of the last 24 hours in one place with summary of the email.
+             It arrange email on basis of the importance or hierarchy set by the user.
           </p>
+
+          <h1>PROJECT IS STILL UNDER DEVELOPMENT</h1>
 
         <div className="flex gap-2 mb-6 flex-wrap">
                   <span className="px-3 py-1 bg-white/5 text-primary text-[10px] rounded-lg uppercase">
                     REACT
                   </span>
                   <span className="px-3 py-1 bg-white/5 text-primary text-[10px] rounded-lg uppercase">
-                    HTML
+                    JAVASCRIPT
                   </span>
                   <span className="px-3 py-1 bg-white/5 text-primary text-[10px] rounded-lg uppercase">
-                    CODE-SNIPPET
+                    GOOGLE-API
                   </span>
                   <span className="px-3 py-1 bg-white/5 text-primary text-[10px] rounded-lg uppercase">
                     TAILWIND.CSS
@@ -132,11 +132,11 @@ const ProjectsMain = () => {
                 </div>
 
          <div className="flex gap-4">
-                <a href="https://codeflare-seven.vercel.app/" target="_blank" rel="noopener noreferrer" className="px-8 py-5 cursor-pointer bg-linear-to-r from-white/70 to-white text-black rounded-xl text-xs font-bold uppercase tracking-widest hover:scale-105 transition">
+                <a href="#" target="_blank" rel="noopener noreferrer" className="px-8 py-5 cursor-pointer bg-linear-to-r from-white/70 to-white text-black rounded-xl text-xs font-bold uppercase tracking-widest hover:scale-105 transition">
                   INITIALIZE_DEMO
                 </a>
 
-                <a href="https://github.com/Name-Archit/CodeSnippetHub" target="_blank" rel="noopener noreferrer" aria-label="View Code Snippet Hub source code on GitHub" className="p-3 border cursor-pointer border-white/20 rounded-xl hover:bg-white/10 transition">
+                <a href="#" target="_blank" rel="noopener noreferrer" aria-label="View Code Snippet Hub source code on GitHub" className="p-3 border cursor-pointer border-white/20 rounded-xl hover:bg-white/10 transition">
                   <span className="material-symbols-outlined text-sm">
                     code
                   </span>
